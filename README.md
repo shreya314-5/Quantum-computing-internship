@@ -39,4 +39,4 @@ and writes the three modules to disk).
 
 ## Acknowledgements
 Structure and reference formulas: *Quantum Computing Internship Handbook – Project 26* and the IBM Quantum
-CHSH tutorial. AI assistance (Claude, Anthropic) was used to draft and test the code.
+CHSH tutorial.
